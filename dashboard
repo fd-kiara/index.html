@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student profile dashboard</title>
+</head>
+<body>
+    <header>
+
+        <h1>Student Profile <b>Dashboard</b></h1>
+        <p>welcome to the official academic portal</p>
+
+    </header>
+
+     <hr>
+
+    <main>
+          
+        <section >
+
+            <h2>Personal Information</h2>
+            <a href="https://www.vu.edu.pk" target="blank">
+                <img src="student.jpg" alt="student profile picture" width="150" height="150">
+            </a>
+
+            <p><i> Note: Click the image above to visit the university website.</i></p>
+          <div>
+            <p><strong>Name:</strong> Alikha Qaisar </p>
+            <p><strong>Program:</strong> BS <u>Information technonolgy</u></p>
+            <p><strong>Current Semester:</strong> 2<sup>nd</sup> Semester </p>
+          </div>
+        </section>
+        <section>
+
+            <h2> Academic records (Current Subjects )</h2>
+
+           <table border="1" cellpadding="10" cellspacing="0">
+              <thead>
+                   <tr>
+                       <th>Subject code</th> 
+                       <th>Subject code</th> 
+                       <th>Subject code</th> 
+                   </tr>
+              </thead> 
+
+              <tbody>
+                    
+                  <tr>
+                      <td> CS201</td>
+                      <td> Introduction to programming</td>
+                      <td>85</td>
+                  </tr>
+
+                   <tr>
+                      <td> Mth100</td>
+                      <td>General mathematics</td>
+                      <td>95</td>
+                  </tr>
+
+                   <tr>
+                      <td> Eng201</td>
+                      <td>Buisness Communication</td>
+                      <td>85</td>
+                  </tr>
+
+                   <tr>
+                      <td> CS301</td>
+                      <td>Data structure</td>
+                      <td>89</td>
+                  </tr>
+
+                   <tr>
+                      <td> Pak522</td>
+                      <td> Pak studies</td>
+                      <td>75</td>
+                  </tr>
+              </tbody>
+
+           </table>
+        </section>
+
+        <br><hr>
+
+        <section>
+            <h2>Technical hobbies</h2>
+               <ul>
+                   <li>Web Development (HTML<SUB>5</SUB> & CSS<sub>3</sub>)</li>
+                   <li>Video Editing & Graphic Designing</li>
+                   <li>Exploring AI Technologies </li>
+               </ul>
+
+        </section>
+
+        <br><hr>
+
+        <section>
+            <h2>Course Admission & Feedback Form</h2>
+            <form action="#" method="POST">
+       
+              <p>
+                <label for="username"> Full Name: </label>
+                <br>
+                <input type="text" id="username" required>
+              </p>
+
+              <p>
+                <label for="password"> Portal Password</label>
+                <br>
+                <input type="password" id="password" name="password" required>
+              </p>
+       
+              <p>
+                 <label>Gender</label><br>
+                 <input type="radio" id="female" name="gender" value="female">Female
+                  <input type="radio" id="male" name="gender" value="male"> Male
+
+              </p>
+
+
+             <p>
+
+              <label>Choose ur Skills:</label><br>
+              <input type="checkbox" id="html" name="Skills" value="html"> HTML
+              
+              <input type="checkbox" id="css" name="Skills" value="css"> CSS
+              
+              <input type="checkbox" id="editing" name="Skills" value="editing"> Video Editing
+
+             </p>
+
+             <p>
+              
+              <label for="city"> Select City</label><br>
+               <select id="city" name="city">
+                      <option value="">-- Choose a City --</option>
+                      <option value="Lahore">Lahore</option>
+                      <option value="Karachi">Karachi</option>
+                      <option value="Islamabad">Islamabad</option>
+
+                </select>
+             </p>
+
+             <p>
+              
+               <label for="feedback">Feedback / Comment:</label>
+               <textarea id="feedback" name="feedback" rows="4" cols="40" placeholder="Write ur feedback here..."></textarea>
+             </p>
+
+            </form>
+        </section>
+
+    </main>    
+    <hr>
+
+    <footer>
+   
+         <p> &copy; 2026 Student Profile Dashboard. All Rights Reserved</p>
+
+    </footer>
+
+
+
+</body>
+</html>
